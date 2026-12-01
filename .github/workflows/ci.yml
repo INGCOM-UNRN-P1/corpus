@@ -35,7 +35,9 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Herramientas del sistema
-        run: sudo apt-get install -y --no-install-recommends gcc binutils
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gcc binutils frama-c-base alt-ergo z3
 
       - uses: astral-sh/setup-uv@v7
         with:
