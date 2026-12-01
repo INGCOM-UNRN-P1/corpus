@@ -1,0 +1,5 @@
+descripcion = "Inconsistencia de ABI entre cabecera e implementación (parker)"
+origen = "sintético"
+
+[herramientas.parker]
+comando = ["parker", "check", ".", "--json"]

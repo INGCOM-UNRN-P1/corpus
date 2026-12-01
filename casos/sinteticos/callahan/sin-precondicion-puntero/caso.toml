@@ -1,0 +1,5 @@
+descripcion = "Contrato ACSL inválido: acceso a puntero sin precondición \\valid(p)"
+origen = "sintético"
+
+[herramientas.callahan]
+comando = ["callahan", "verify", "main.c", "--sin-contraejemplos", "--json"]

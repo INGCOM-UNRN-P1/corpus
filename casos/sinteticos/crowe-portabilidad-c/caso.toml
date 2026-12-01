@@ -1,0 +1,5 @@
+descripcion = "Asunción no portable entre arquitecturas LP64/ILP32 (crowe)"
+origen = "sintético"
+
+[herramientas.crowe]
+comando = ["crowe", "lint", "main.c", "--json"]

@@ -1,0 +1,5 @@
+descripcion = "Verificación integral de código C limpio con el orquestador (ripley)"
+origen = "sintético"
+
+[herramientas.ripley]
+comando = ["ripley", "check", "main.c", "--json"]

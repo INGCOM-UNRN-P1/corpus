@@ -1,0 +1,5 @@
+descripcion = "Fallo en tiempo de ejecución diagnosticado por hal (hal)"
+origen = "sintético"
+
+[herramientas.hal]
+comando = ["hal", "check", "main.c", "--json"]

@@ -1,0 +1,5 @@
+descripcion = "Ciclo de inclusión entre cabeceras C (wierzbowski)"
+origen = "sintético"
+
+[herramientas.wierzbowski]
+comando = ["wierzbowski", "check", ".", "--json"]

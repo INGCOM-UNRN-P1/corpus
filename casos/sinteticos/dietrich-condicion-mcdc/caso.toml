@@ -1,0 +1,5 @@
+descripcion = "Decisión booleana compuesta para análisis MC/DC (dietrich)"
+origen = "sintético"
+
+[herramientas.dietrich]
+comando = ["dietrich", "check", "main.c", "--json"]

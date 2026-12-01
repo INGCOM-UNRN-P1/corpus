@@ -1,0 +1,5 @@
+descripcion = "Estructura TDA expuesta en cabecera pública (motoko)"
+origen = "sintético"
+
+[herramientas.motoko]
+comando = ["motoko", "check", "main.h", "--json"]

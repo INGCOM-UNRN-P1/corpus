@@ -1,0 +1,5 @@
+descripcion = "Función pública sin docblock Doxygen completo (corbel)"
+origen = "sintético"
+
+[herramientas.corbel]
+comando = ["corbel", "lint", "main.c", "--json"]

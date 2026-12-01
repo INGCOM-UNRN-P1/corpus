@@ -1,0 +1,5 @@
+descripcion = "Proyecto basado en plantilla-TP con contratos ACSL en ejercicios/ejercicio1/lista.c"
+origen = "sintético"
+
+[herramientas.callahan]
+comando = ["callahan", "verify", "ejercicios/ejercicio1/lista.c", "--json"]

@@ -1,0 +1,5 @@
+descripcion = "Análisis de switch sin rama default (rachel)"
+origen = "sintético"
+
+[herramientas.rachel]
+comando = ["rachel", "check", "main.c", "--json"]

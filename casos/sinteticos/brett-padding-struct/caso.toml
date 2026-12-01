@@ -1,0 +1,5 @@
+descripcion = "Estructura con padding desperdiciado por orden subóptimo de campos (brett)"
+origen = "sintético"
+
+[herramientas.brett]
+comando = ["brett", "audit", "main.c", "--json"]

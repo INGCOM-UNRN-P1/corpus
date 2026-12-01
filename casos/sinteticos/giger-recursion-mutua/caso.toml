@@ -1,0 +1,5 @@
+descripcion = "Recursión mutua detectada en grafo de llamadas (giger)"
+origen = "sintético"
+
+[herramientas.giger]
+comando = ["giger", "check", "main.c", "--json"]

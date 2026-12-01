@@ -1,0 +1,5 @@
+descripcion = "Contrato ACSL inválido: implementación incumple postcondición"
+origen = "sintético"
+
+[herramientas.callahan]
+comando = ["callahan", "verify", "main.c", "--sin-contraejemplos", "--json"]

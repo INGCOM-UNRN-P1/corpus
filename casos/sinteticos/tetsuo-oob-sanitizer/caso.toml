@@ -1,0 +1,5 @@
+descripcion = "Acceso fuera de rango detectado con sanitizers (tetsuo)"
+origen = "sintético"
+
+[herramientas.tetsuo]
+comando = ["tetsuo", "check", "main.c", "--json"]

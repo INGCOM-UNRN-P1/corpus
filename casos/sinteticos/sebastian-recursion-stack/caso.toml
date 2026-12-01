@@ -1,0 +1,5 @@
+descripcion = "Análisis estático de recursión y uso de stack (sebastian)"
+origen = "sintético"
+
+[herramientas.sebastian]
+comando = ["sebastian", "check", "main.c", "--json"]

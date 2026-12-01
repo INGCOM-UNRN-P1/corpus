@@ -1,0 +1,5 @@
+descripcion = "Macro sin paréntesis con riesgo de precedencia (zhora)"
+origen = "sintético"
+
+[herramientas.zhora]
+comando = ["zhora", "check", "main.c", "--json"]
