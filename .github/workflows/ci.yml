@@ -43,9 +43,7 @@ jobs:
 
       - name: Instalar los analizadores desde git
         run: |
-          for herramienta in gaff kaneda spunkmeyer daedalus vasquez zhora; do
-            uv tool install "git+https://github.com/INGCOM-UNRN-P1/${herramienta}"
-          done
+          uvx --from git+https://github.com/INGCOM-UNRN-P1/mother mother instalar --perfil analisis --perfil estudiante
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Correr el corpus
