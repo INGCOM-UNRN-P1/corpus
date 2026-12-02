@@ -49,5 +49,10 @@ jobs:
           uvx --from git+https://github.com/INGCOM-UNRN/mother mother --org c instalar --perfil analisis --perfil estudiante
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
+      - name: Diagnóstico de callahan
+        run: |
+          callahan doctor --json || true
+          callahan verify casos/sinteticos/callahan/valor-absoluto/main.c --json || true
+
       - name: Correr el corpus
         run: python3 scripts/correr.py --concordancia
