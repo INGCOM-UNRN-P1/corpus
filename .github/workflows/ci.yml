@@ -37,7 +37,7 @@ jobs:
       - name: Herramientas del sistema
         run: |
           sudo apt-get update
-          sudo apt-get install -y gcc binutils frama-c z3 why3
+          sudo apt-get install -y gcc binutils frama-c-base z3 why3
           why3 config detect || true
           frama-c -wp-help >/dev/null 2>&1 && echo "WP OK" || echo "WP NO DISPONIBLE"
 
