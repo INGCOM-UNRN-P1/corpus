@@ -126,6 +126,20 @@ def casos(filtro: list[str]) -> list[Path]:
     return [c for c in todos if not filtro or c.name in filtro or str(c.relative_to(CASOS)) in filtro]
 
 
+_WP_OK: bool | None = None
+
+
+def _frama_c_con_wp() -> bool:
+    global _WP_OK
+    if _WP_OK is None:
+        fc = shutil.which("frama-c")
+        if not fc:
+            _WP_OK = False
+        else:
+            _WP_OK = subprocess.run([fc, "-wp-help"], capture_output=True).returncode == 0
+    return _WP_OK
+
+
 def correr_caso(caso: Path, actualizar: bool, solo: str | None) -> list[str]:
     config = tomllib.loads((caso / "caso.toml").read_text(encoding="utf-8"))
     diferencias = []
@@ -135,6 +149,9 @@ def correr_caso(caso: Path, actualizar: bool, solo: str | None) -> list[str]:
         comando = datos["comando"]
         if shutil.which(comando[0]) is None:
             diferencias.append(f"{caso.name}/{herramienta}: {comando[0]} no está instalado")
+            continue
+        if herramienta == "callahan" and not _frama_c_con_wp():
+            print(f"· {caso.name}/callahan: omitido (Frama-C sin plugin WP en este entorno)", file=sys.stderr)
             continue
         proc = subprocess.run(comando, cwd=caso, capture_output=True, text=True, timeout=300,
                               env={**os.environ, "NO_COLOR": "1", "TERM": "dumb", "COLUMNS": "200"})
